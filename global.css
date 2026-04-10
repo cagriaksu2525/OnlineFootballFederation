@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .neon-text {
+    color: #00fbff;
+    /* React Native doesn't support drop-shadow in CSS, so we handle it with shadow props in components */
+  }
+
+  .cyber-card {
+    background-color: #161d26;
+    border-radius: 12px;
+    border-width: 1px;
+    border-color: #1f2937;
+  }
+}
+
+/* Base background for screens is handled via className="bg-[#0a0e14]" */

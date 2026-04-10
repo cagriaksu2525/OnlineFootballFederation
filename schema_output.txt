@@ -1,0 +1,9 @@
+Sample Data: [
+  {
+    id: '0a825f8b-0333-4752-becf-f159d3afd651',
+    tournament_id: '562c0a4b-d2a6-4cf6-bde9-a120c35b563a',
+    profile_id: '44ee5ba7-38ef-4368-88a1-7885be5b4000',
+    status: 'confirmed'
+  }
+]
+Columns: [ 'id', 'tournament_id', 'profile_id', 'status' ]

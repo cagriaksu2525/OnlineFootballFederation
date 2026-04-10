@@ -1,0 +1,53 @@
+{
+  "custom_leagues": [
+    {
+      "id": "3b6d8675-8c93-41a8-8764-a9c503dffe92",
+      "name": "Deneme kupası",
+      "image_url": "https://dlquyfscokvgtckbcudj.supabase.co/storage/v1/object/public/avatars/league_1773145609074.jpg",
+      "created_by": "44ee5ba7-38ef-4368-88a1-7885be5b4000",
+      "status": "active",
+      "created_at": "2026-03-10T12:26:50.259866+00:00",
+      "promotion_count": 0,
+      "relegation_count": 0,
+      "parent_league_id": null,
+      "type": "cup",
+      "participant_limit": 8,
+      "p_count": 0,
+      "f_count": 7
+    },
+    {
+      "id": "926c56ae-0302-4a3c-9fb7-109e432c45eb",
+      "name": "DENEME LİGİ",
+      "image_url": "https://dlquyfscokvgtckbcudj.supabase.co/storage/v1/object/public/avatars/league_1773158229089.jpg",
+      "created_by": "44ee5ba7-38ef-4368-88a1-7885be5b4000",
+      "status": "active",
+      "created_at": "2026-03-10T15:57:10.831675+00:00",
+      "promotion_count": 0,
+      "relegation_count": 0,
+      "parent_league_id": null,
+      "type": "league",
+      "participant_limit": 8,
+      "p_count": 8,
+      "f_count": 0
+    }
+  ],
+  "tournaments": [
+    {
+      "id": "66ab85b2-bbdb-4f39-8526-a2b8d08abda3",
+      "name": "Deneme 1",
+      "status": "finished",
+      "created_at": "2026-03-10T01:40:12.602041+00:00",
+      "max_participants": 8,
+      "is_clan": false,
+      "type": "knockout",
+      "stage_start_times": {
+        "Final": "2026-03-10T01:47:44.949Z",
+        "Yarı Final": "2026-03-10T01:46:49.164Z",
+        "Çeyrek Final": "2026-03-10T01:45:42.807Z"
+      },
+      "stage_duration": 15,
+      "p_count": 8,
+      "f_count": 7
+    }
+  ]
+}

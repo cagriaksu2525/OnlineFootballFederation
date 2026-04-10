@@ -41,3 +41,15 @@ app-example
 # generated native folders
 /ios
 /android
+node_modules
+*.log
+*.txt
+*.bat
+*.ps1
+*build_bundle*
+prebuild*
+npm_install.log
+.gradle_home/
+.gemini/
+scratch/
+tmp/

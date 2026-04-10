@@ -1,0 +1,6 @@
+--- START ---
+FED_SETTINGS: [{"id":1,"promotion_count":1,"relegation_count":4,"is_active":true,"support_phone":"905461252309","join_code":"3750","participant_limit":24}]
+FED_PARTICIPANTS_COUNT: 0
+CUSTOM_LEAGUES_SAMPLE: [{"id":"6a49b09d-fd15-41b5-b115-7ee0d2dc9159","name":"Galatasaray SK","short_code":"6860","observer_code":"5369"},{"id":"b40200bb-430d-496d-930a-b1fced5adbea","name":"Federation Champions Cup","short_code":"9498","observer_code":"2182"},{"id":"340e7119-92a4-4563-89ec-8374de3f599b","name":"Federation Champions Cup","short_code":"2300","observer_code":"6842"}]
+TOURNAMENTS_SAMPLE: null
+--- END ---

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "09b4a0d3-5b4c-4e46-a429-f85fc4edb6cc",
+    "name": "Şampiyonlar Ligi",
+    "type": "champions",
+    "created_by": "44ee5ba7-38ef-4368-88a1-7885be5b4000",
+    "status": "active",
+    "created_at": "2026-02-27T23:42:03.401542+00:00"
+  },
+  {
+    "id": "f3c6d843-cff5-4201-9dc1-132c2ea14f59",
+    "name": "Efootball Kupası",
+    "type": "cup",
+    "created_by": "44ee5ba7-38ef-4368-88a1-7885be5b4000",
+    "status": "active",
+    "created_at": "2026-02-27T20:11:34.492582+00:00"
+  },
+  {
+    "id": "2d6bbe67-df70-430c-835f-d699a35e2f7b",
+    "name": "Bloodline",
+    "type": "league",
+    "created_by": "44ee5ba7-38ef-4368-88a1-7885be5b4000",
+    "status": "active",
+    "created_at": "2026-02-26T14:24:31.64332+00:00"
+  }
+]
